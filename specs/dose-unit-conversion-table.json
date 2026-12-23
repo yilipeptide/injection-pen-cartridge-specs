@@ -1,0 +1,29 @@
+{
+  "publisher": "Yili Peptide",
+  "sourceUrl": "https://yilipeptide.com/dual-chamber-peptide-pens/",
+  "license": "MIT",
+  "updated": "2026-12-23",
+  "disclaimer": "Purely mathematical volumetric conversion table for 100U/mL calibrated 3 mL (300U) single-chamber cartridge housings. Provided solely for analytical, engineering, and labeling reference.",
+  "calibrationStandard": {
+    "cartridgeVolumeMl": 3.0,
+    "unitsPerMl": 100,
+    "totalCartridgeUnits": 300,
+    "volumePerUnitMl": 0.01,
+    "maxDialPerActuationUnits": 60,
+    "maxVolumePerActuationMl": 0.6
+  },
+  "formulas": {
+    "concentrationMgPerMl": "totalMg / cartridgeVolumeMl",
+    "mgPerUnit": "totalMg / totalCartridgeUnits",
+    "unitsForTargetMg": "(targetMg / totalMg) * totalCartridgeUnits"
+  },
+  "referenceRows": [
+    { "totalMgIn3Ml": 5, "mgPerMl": 1.6667, "mgPer1U": 0.0167, "mgPer5U": 0.0833, "mgPer10U": 0.1667, "mgPer20U": 0.3333, "mgPer30U": 0.5, "mgPer60U": 1.0 },
+    { "totalMgIn3Ml": 10, "mgPerMl": 3.3333, "mgPer1U": 0.0333, "mgPer5U": 0.1667, "mgPer10U": 0.3333, "mgPer20U": 0.6667, "mgPer30U": 1.0, "mgPer60U": 2.0 },
+    { "totalMgIn3Ml": 15, "mgPerMl": 5.0, "mgPer1U": 0.05, "mgPer5U": 0.25, "mgPer10U": 0.5, "mgPer20U": 1.0, "mgPer30U": 1.5, "mgPer60U": 3.0 },
+    { "totalMgIn3Ml": 20, "mgPerMl": 6.6667, "mgPer1U": 0.0667, "mgPer5U": 0.3333, "mgPer10U": 0.6667, "mgPer20U": 1.3333, "mgPer30U": 2.0, "mgPer60U": 4.0 },
+    { "totalMgIn3Ml": 30, "mgPerMl": 10.0, "mgPer1U": 0.1, "mgPer5U": 0.5, "mgPer10U": 1.0, "mgPer20U": 2.0, "mgPer30U": 3.0, "mgPer60U": 6.0 },
+    { "totalMgIn3Ml": 50, "mgPerMl": 16.6667, "mgPer1U": 0.1667, "mgPer5U": 0.8333, "mgPer10U": 1.6667, "mgPer20U": 3.3333, "mgPer30U": 5.0, "mgPer60U": 10.0 },
+    { "totalMgIn3Ml": 60, "mgPerMl": 20.0, "mgPer1U": 0.2, "mgPer5U": 1.0, "mgPer10U": 2.0, "mgPer20U": 4.0, "mgPer30U": 6.0, "mgPer60U": 12.0 }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "publisher": "Yili Peptide",
+  "sourceUrl": "https://yilipeptide.com/custom-peptide-packaging/",
+  "license": "MIT",
+  "updated": "2026-12-23",
+  "note": "Standard private-label outer box architectures and inner tray layouts for single-chamber (3 mL) and dual-chamber (4 mL) injection pen kits.",
+  "kitInsertLayouts": {
+    "singleChamberStandard": {
+      "cavities": 6,
+      "components": ["1x Injection pen (3 mL 60U)", "1x Single-chamber glass cartridge (3 mL)", "4x Pen needles"]
+    },
+    "dualChamberStandard": {
+      "cavities": 7,
+      "components": ["1x Dual-chamber pen body", "1x Dual-chamber glass cartridge (4 mL)", "1x Threaded cartridge holder sleeve", "4x Pen needles"]
+    }
+  },
+  "boxStyles": [
+    {
+      "code": "01",
+      "name": "Folding carton + thermoformed PET plastic tray",
+      "windowOption": "Optional clear PET display window",
+      "typicalBoard": "350–400 gsm white SBS cardstock",
+      "bestFor": "High-volume lightweight shipping and cost-efficient starter kits"
+    },
+    {
+      "code": "02",
+      "name": "Drawer-style sliding box + custom EVA insert",
+      "windowOption": "Optional sleeve window + ribbon pull tab",
+      "typicalBoard": "1200 gsm rigid greyboard wrapped in 157 gsm art paper",
+      "bestFor": "Premium reusable pen kits and tactile unboxing presentation"
+    },
+    {
+      "code": "03",
+      "name": "Rigid flip-top magnetic box + custom EVA insert",
+      "windowOption": "Optional lid display window",
+      "typicalBoard": "1200 gsm rigid greyboard + concealed neodymium magnets",
+      "bestFor": "Flagship reusable pen presentation kits"
+    },
+    {
+      "code": "04",
+      "name": "Metal pen case + molded insert & printed paper sleeve",
+      "windowOption": "Solid matte tinplate/aluminum case with CMYK outer paper sleeve",
+      "typicalBoard": "Metal shell + matching base & lid molded cavities",
+      "bestFor": "Maximum crush protection and reusable travel storage"
+    },
+    {
+      "code": "05",
+      "name": "Two-piece rigid lid-and-base box + custom EVA insert",
+      "windowOption": "Solid telescope lid",
+      "typicalBoard": "1200 gsm rigid greyboard + die-cut high-density EVA foam",
+      "bestFor": "Clean retail-style kit presentation with full-bleed lid branding"
+    },
+    {
+      "code": "06",
+      "name": "Corrugated tuck-top mailer box + custom EVA insert",
+      "windowOption": "Solid mailer with inside-lid CMYK print option",
+      "typicalBoard": "E-flute or B-flute corrugated board",
+      "bestFor": "Direct parcel fulfillment without secondary outer cartons"
+    }
+  ]
+}

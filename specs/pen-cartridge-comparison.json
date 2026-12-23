@@ -1,0 +1,91 @@
+{
+  "publisher": "Yili Peptide",
+  "sourceUrl": "https://yilipeptide.com/dual-chamber-peptide-pens/",
+  "license": "MIT",
+  "updated": "2026-12-23",
+  "note": "Reference mechanical and packaging engineering specifications for 3 mL single-chamber and 4 mL dual-chamber injection pen systems. Always confirm final cavity clearances and cartridge tolerances with physical samples.",
+  "penSystems": [
+    {
+      "id": "single-chamber-disposable-3ml-60u",
+      "category": "Single-Chamber",
+      "type": "Disposable",
+      "cartridgeFormat": "3 mL standard single-chamber glass cartridge (300U nominal at 100U/mL)",
+      "maxSingleActuation": "60U (0.60 mL)",
+      "dialResolution": "1U (0.01 mL per unit increment)",
+      "referenceDimensionsMm": {
+        "length": 171,
+        "outerDiameter": 17
+      },
+      "standardColorsAvailable": 8,
+      "needleThreadStandard": "ISO 11608-2 universal screw-on pen needle (31G / 32G, 4–8 mm)",
+      "requiresSeparateCartridgeSleeve": false,
+      "typicalKitContents": [
+        "1x Disposable single-chamber pen",
+        "1x 3 mL single-chamber cartridge",
+        "4x Disposable pen needles"
+      ]
+    },
+    {
+      "id": "single-chamber-reusable-3ml-60u",
+      "category": "Single-Chamber",
+      "type": "Reusable",
+      "cartridgeFormat": "3 mL standard single-chamber glass cartridge (replaceable)",
+      "maxSingleActuation": "60U (0.60 mL)",
+      "dialResolution": "1U (0.01 mL per unit increment)",
+      "referenceDimensionsMm": {
+        "length": 160,
+        "outerDiameter": 16
+      },
+      "standardColorsAvailable": 7,
+      "needleThreadStandard": "ISO 11608-2 universal screw-on pen needle (31G / 32G, 4–8 mm)",
+      "requiresSeparateCartridgeSleeve": false,
+      "typicalKitContents": [
+        "1x Reusable single-chamber pen body",
+        "1x 3 mL single-chamber cartridge",
+        "4x Disposable pen needles"
+      ]
+    },
+    {
+      "id": "dual-chamber-disposable-4ml",
+      "category": "Dual-Chamber",
+      "type": "Disposable",
+      "cartridgeFormat": "4 mL dual-chamber glass cartridge (lyophilized chamber + diluent chamber with bypass channel)",
+      "doseSettings": "Fixed multi-step settings (2 / 4 / 6) depending on actuator housing",
+      "referenceDimensionsMm": {
+        "length": 175,
+        "outerDiameter": 18
+      },
+      "needleThreadStandard": "ISO 11608-2 compatible pen needle (confirm cartridge hub fit prior to order)",
+      "requiresSeparateCartridgeSleeve": true,
+      "typicalKitContents": [
+        "1x Disposable dual-chamber pen body",
+        "1x 4 mL dual-chamber cartridge",
+        "1x Clear threaded cartridge holder sleeve",
+        "4x Disposable pen needles"
+      ]
+    },
+    {
+      "id": "dual-chamber-reusable-4ml-60u",
+      "category": "Dual-Chamber",
+      "type": "Reusable",
+      "cartridgeFormat": "4 mL dual-chamber glass cartridge (replaceable)",
+      "maxSingleActuation": "60U",
+      "referenceDimensionsMm": {
+        "length": 175,
+        "outerDiameter": 18
+      },
+      "needleThreadStandard": "ISO 11608-2 compatible pen needle (confirm cartridge hub fit prior to order)",
+      "requiresSeparateCartridgeSleeve": true,
+      "typicalKitContents": [
+        "1x Reusable dual-chamber pen body",
+        "1x 4 mL dual-chamber cartridge",
+        "1x Clear threaded cartridge holder sleeve",
+        "4x Disposable pen needles"
+      ]
+    }
+  ],
+  "needleReference": [
+    { "gauge": "32G", "outerDiameterMm": 0.23, "commonLengthsMm": [4, 5, 6], "threadStandard": "ISO 11608-2" },
+    { "gauge": "31G", "outerDiameterMm": 0.25, "commonLengthsMm": [4, 5, 6, 8], "threadStandard": "ISO 11608-2" }
+  ]
+}
