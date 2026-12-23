@@ -1,0 +1,35 @@
+{
+  "title": "Yili Peptide Injection Pen & Cartridge Specs: 3 mL Single-Chamber vs. 4 mL Dual-Chamber Engineering Reference & 60U Volumetric Tables",
+  "description": "<p>Open-source mechanical dimensions, volumetric 60U dial-conversion tables, ISO 11608-2 pen needle compatibility references, and private-label pen kit packaging layouts maintained by <a href=\"https://yilipeptide.com/\">Yili Peptide</a>.</p><ul><li>Hardware comparison between 3 mL single-chamber (disposable 171 x 17 mm &amp; reusable 160 x 16 mm, 60U) and 4 mL dual-chamber injection pen housings.</li><li>Standard 100U/mL volumetric conversion matrix for 3 mL (300U) cartridge calibration and 1U–60U dial math.</li><li>ISO 11608-2 universal screw-on pen needle reference (31G &amp; 32G, 4–8 mm).</li><li>Six private-label pen kit box and insert architectures (folding carton + PET tray, drawer box, rigid flip-top, metal pen case, two-piece rigid box, and corrugated mailer).</li></ul><p>Full engineering guide: <a href=\"https://yilipeptide.com/dual-chamber-peptide-pens/\">yilipeptide.com/dual-chamber-peptide-pens/</a></p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Yili Peptide",
+      "affiliation": "Yili Peptide (yilipeptide.com)"
+    }
+  ],
+  "keywords": [
+    "Yili Peptide",
+    "single-chamber injection pen",
+    "dual-chamber cartridge",
+    "3 mL cartridge",
+    "60U injector pen",
+    "ISO 11608-2 pen needle",
+    "pen kit packaging",
+    "peptide packaging"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://yilipeptide.com/dual-chamber-peptide-pens/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://yilipeptide.com/custom-peptide-packaging/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
