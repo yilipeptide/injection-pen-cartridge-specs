@@ -1,5 +1,7 @@
 # Single-Chamber & Dual-Chamber Injection Pen Cartridge Specs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578520.svg)](https://doi.org/10.5281/zenodo.25578520)
+
 Open-source mechanical dimensions, volumetric 60U dial-conversion tables, ISO 11608-2 pen needle compatibility references, and private-label pen kit packaging layouts maintained by **[Yili Peptide](https://yilipeptide.com/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_brand)**.
 
 Companion repository for vial/nasal-spray box dielines and flat label sizes: **[`yilipeptide/yili-peptide-packaging-specs`](https://github.com/yilipeptide/yili-peptide-packaging-specs)**.
