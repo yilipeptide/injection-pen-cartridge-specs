@@ -71,6 +71,9 @@ Machine-readable JSON dataset: [`specs/pen-packaging-insert-styles.json`](./spec
 - **Interactive Label Size Chart & SVG Generator:** [Peptide Vial, Pen & Nasal Spray Label Tool](https://yilipeptide.com/resources/peptide-vial-label-size-chart/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_label_tool)
 - **Custom Boxes, Trays & Labels:** [Custom Peptide Packaging Guide](https://yilipeptide.com/custom-peptide-packaging/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_packaging)
 - **3D-Printed Cold-Storage Pen & Vial Cases:** [Custom 3D-Printed Storage Cases](https://yilipeptide.com/3d-printed-peptide-storage-cases/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_3d_cases)
+- **60U / 3 mL Pen Clicks & Reconstitution Calculator:** [Interactive Volumetric Math Tool](https://yilipeptide.com/resources/peptide-reconstitution-concentration-calculator/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_calculator)
+- **Verified B2B Fulfillment Case Studies:** [Real NDA-Redacted Orders & Print Proofs](https://yilipeptide.com/case-studies/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_pen_specs_202612&utm_content=readme_case_studies)
+- **YouTube Walkthrough — 3 mL Single vs 4 mL Dual-Chamber Empty Pens:** [Watch Short #1 (35s)](https://youtube.com/shorts/buI-5I71ZAQ)
 
 ---
 
